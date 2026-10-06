@@ -79,6 +79,8 @@ Restore `8.0` if you want to match the downloadable project.
 
 ## 5. Save two presets
 
+First, save the shader with `Ctrl+S` and wait for the saved indicator. This stores the new Config schema before you create presets against it.
+
 Set **Speed** to `0.4`, open **Presets**, use its save action, and name the preset **Calm**.
 
 Set **Speed** to `2` and save another preset named **Fast**. Select either preset to restore its value.
