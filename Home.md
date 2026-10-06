@@ -20,7 +20,7 @@ Build a shader, tune it while it runs, and keep the result in your own library.
 
 ## Versions covered
 
-The core tutorial covers **v1.5.0** and the current development code. The plugins guide explicitly marks the newer official catalogue workflow as **Development**; v1.5.0 uses built-in Shadertoy and Wallpaper Engine commands. Check **Help → About** for your app version.
+The core tutorial covers **v1.5.0** and the current development code. The plugins guide explicitly marks the newer official catalogue workflow as **Development**; v1.5.0 uses built-in Shadertoy and Wallpaper Engine commands. On Desktop, check **Help → About Shadergrove…** for your app version.
 
 This guide was checked against the v1.5.0 tag and development commit [f4ad6d8](https://github.com/antelm-dev/shadergrove/commit/f4ad6d8) on **6 October 2026**. Features present in source can depend on server configuration; their presence does not verify a particular deployment.
 
